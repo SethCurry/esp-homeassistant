@@ -1,0 +1,4 @@
+version: "0.0.1"
+description: "A component for HomeAssistant autodiscovery via MQTT"
+url: "https://github.com/SethCurry/esp-homeassistant"
+
